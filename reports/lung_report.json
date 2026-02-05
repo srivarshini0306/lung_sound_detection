@@ -1,0 +1,20 @@
+{
+    "classification": "Bronchiolitis",
+    "confidence": 0.9991169571876526,
+    "file": "C:\\Users\\sriva\\AppData\\Local\\Temp\\tmp68n_gayh.wav",
+    "fs": 4000,
+    "duration_s": 20.0,
+    "breaths_detected": 8,
+    "breathing_rate": 25.149700598802397,
+    "SNR_dB": 19.374977444629028,
+    "spectral": {
+        "low_band_energy_%": 98.61107264646171,
+        "mid_band_energy_%": 0.047677937468526194,
+        "high_band_energy_%": 0.0008597038505287766,
+        "spectral_centroid_hz": 124.3914193740365
+    },
+    "adventitious": {
+        "wheeze_index_%": 0.047677937468526194,
+        "crackle_index_%": 87.15440727672747
+    }
+}
